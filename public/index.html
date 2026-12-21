@@ -24,6 +24,26 @@
       Learn how to configure a non-root public URL by running `npm run build`.
     -->
     <title>Matias Calvar</title>
+    <link
+      rel="preload"
+      href="%PUBLIC_URL%/fonts/montserrat-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <style>
+      /* Inlined so the dark background and font are known before the main CSS loads. */
+      @font-face {
+        font-family: "Montserrat";
+        font-style: normal;
+        font-weight: 300 700;
+        font-display: swap;
+        src: url("%PUBLIC_URL%/fonts/montserrat-latin.woff2") format("woff2");
+      }
+      html {
+        background-color: #0f0f0f;
+      }
+    </style>
   </head>
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
