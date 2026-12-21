@@ -1,6 +1,7 @@
 import style from "./Projects.module.css";
 import Project from "./Project/Project";
 import Tech from "./Tech/Tech";
+import { GITHUB_URL } from "../../links";
 
 function Projects() {
   const listOfProjects = [
@@ -12,7 +13,7 @@ function Projects() {
         "• Nextjs, React, TypeScript, Tailwind CSS, react-icons",
       ],
       urls: [
-        "https://github.com/matiascalvar/blogpage-challenge",
+        `${GITHUB_URL}/blogpage-challenge`,
         "https://react-bytes.vercel.app/",
       ],
     },
@@ -24,7 +25,7 @@ function Projects() {
         "• Javascript, React, Redux, Nodejs, TypeScript, Mercado Pago, PostgreSQL",
       ],
       urls: [
-        "https://github.com/matiascalvar/medical-hub-pf",
+        `${GITHUB_URL}/medical-hub-pf`,
         "https://medicalhub.netlify.app/",
       ],
     },
@@ -36,7 +37,7 @@ function Projects() {
         "• Javascript, React, Redux, Nodejs, Responsive Design, Expressjs, PostgreSQL",
       ],
       urls: [
-        "https://github.com/matiascalvar/PI-Dogs-main",
+        `${GITHUB_URL}/PI-Dogs-main`,
         // "https://dogs-pi-spa.netlify.app/",
       ],
     },
@@ -48,7 +49,7 @@ function Projects() {
         "• Javascript, React, Nestjs, Nodejs, TypeORM, Responsive Design",
       ],
       urls: [
-        "https://github.com/matiascalvar/challenge",
+        `${GITHUB_URL}/challenge`,
         // "https://todos-nestjs.netlify.app/",
       ],
     },
@@ -58,7 +59,7 @@ function Projects() {
         "A fictional website for a Museum of Coffee using Bootstrap but trying to get the less bootstrap appearance possible.",
       technologies: ["Javascript, Bootstrap, Responsive Design"],
       urls: [
-        "https://github.com/matiascalvar/Museum-of-Coffee",
+        `${GITHUB_URL}/Museum-of-Coffee`,
         "https://matiascalvar.github.io/Museum-of-Coffee/",
       ],
     },
@@ -68,7 +69,7 @@ function Projects() {
         "A landing page for a fictional product: el mate definitivo. Made as a FreeCodeCamp project.",
       technologies: ["• Javascript, Bootstrap, Responsive Design"],
       urls: [
-        "https://github.com/matiascalvar/landing-page",
+        `${GITHUB_URL}/landing-page`,
         "https://matiascalvar.github.io/landing-page/",
       ],
     },
@@ -89,7 +90,7 @@ function Projects() {
       <p className={style.seeMore}>
         See more projects on my{" "}
         <a
-          href="https://github.com/matiascalvar?tab=repositories"
+          href={`${GITHUB_URL}?tab=repositories`}
           target="_blank"
           rel="noopener noreferrer"
         >

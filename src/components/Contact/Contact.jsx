@@ -1,6 +1,7 @@
 import { FaLinkedin, FaGithubSquare } from "react-icons/fa";
 import style from "./Contact.module.css";
 import CV from "../../assets/Matias_Calvar_CV.pdf";
+import { GITHUB_URL, LINKEDIN_URL } from "../../links";
 
 function Contact() {
   return (
@@ -9,7 +10,7 @@ function Contact() {
         <span className={style.iconResume}>Resume</span>
       </a>
       <a
-        href="https://www.linkedin.com/in/matiascalvar/"
+        href={LINKEDIN_URL}
         aria-label="LinkedIn"
         target="_blank"
         rel="noopener noreferrer"
@@ -20,7 +21,7 @@ function Contact() {
         <span className={style.iconText}>LinkedIn</span>
       </a>
       <a
-        href="https://github.com/matiascalvar"
+        href={GITHUB_URL}
         aria-label="GitHub"
         target="_blank"
         rel="noopener noreferrer"

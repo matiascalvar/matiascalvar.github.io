@@ -1,6 +1,7 @@
 import { render, screen, within } from "@testing-library/react";
 import "@testing-library/jest-dom";
 import App from "./App";
+import { GITHUB_URL, LINKEDIN_URL } from "./links";
 
 test("renders the introduction inside the main landmark", () => {
   render(<App />);
@@ -22,10 +23,10 @@ test("contact icon links are labelled independently of their visible text", () =
   // The visible text is hidden by CSS on narrow screens, so the label must be explicit.
   expect(screen.getByLabelText("LinkedIn")).toHaveAttribute(
     "href",
-    "https://www.linkedin.com/in/matiascalvar/"
+    LINKEDIN_URL
   );
   expect(screen.getByLabelText("GitHub")).toHaveAttribute(
     "href",
-    "https://github.com/matiascalvar"
+    GITHUB_URL
   );
 });
