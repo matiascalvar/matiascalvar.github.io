@@ -1,0 +1,4 @@
+# Keep the resume out of search results. Don't also block PDFs in robots.txt:
+# crawlers have to fetch the file to see this header.
+/*.pdf
+  X-Robots-Tag: noindex, nofollow
