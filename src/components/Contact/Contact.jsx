@@ -10,6 +10,7 @@ function Contact() {
       </a>
       <a
         href="https://www.linkedin.com/in/matiascalvar/"
+        aria-label="LinkedIn"
         target="_blank"
         rel="noopener noreferrer"
       >
@@ -20,6 +21,7 @@ function Contact() {
       </a>
       <a
         href="https://github.com/matiascalvar"
+        aria-label="GitHub"
         target="_blank"
         rel="noopener noreferrer"
       >
