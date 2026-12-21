@@ -1,5 +1,5 @@
 import { render, screen, within } from "@testing-library/react";
-import "@testing-library/jest-dom";
+import "@testing-library/jest-dom/vitest";
 import App from "./App";
 import { GITHUB_URL, LINKEDIN_URL } from "./links";
 
